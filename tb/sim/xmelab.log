@@ -1,0 +1,7 @@
+xmelab(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+xmelab: *N,CGNSWA: (File: cover.cf, Line: 3): A covergroup is not (de)selected with the "-all" option of the (de)select_coverage command. Use the coverage metric "-covergroup" with the (de)select_coverage command to (de)select a covergroup.
+xmelab: *W,COVEOP: cover.cf:7 "-all" with set_expr_scoring is an expensive option as it selects all the expressions in the design. It has been deprecated and will not be supported in subsequent releases.
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmelab: Memory Usage - Final: 60.8M, Peak: 60.8M, Peak virtual: 163.8M
+xmelab: CPU Usage - 0.3s system + 1.5s user = 1.8s total (3.6s, 50.6% cpu)

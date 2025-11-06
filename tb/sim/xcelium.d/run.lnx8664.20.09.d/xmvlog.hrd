@@ -1,0 +1,20 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INCDIR
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/rtl
+-INCDIR
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/axi_vc/
+-INCDIR
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/spi_vc/
+-INCDIR
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/design_spec/
+-INCDIR
+../harness/
+-INCDIR
+../tests
+-DEFINE
+TRACER_ENABLE
+-INCDIR
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src

@@ -1,0 +1,8 @@
+  `include "ovm_axi_defines.sv"
+  `include "ovm_axi_if_wrapper.sv"
+  `include "ovm_axi_tran_item.sv"
+  `include "ovm_axi_master_driver.sv"
+  `include "ovm_axi_master_sequencer.sv"
+  `include "ovm_axi_seq_lib.sv"
+  `include "ovm_axi_monitor.sv"
+  `include "ovm_axi_agent.sv"

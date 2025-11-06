@@ -1,0 +1,29 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-compile
+test_files_pkg.sv
+tests.sv
+-cdslib
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/tb/sim/cds.lib
+-hdlvar
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/tb/sim/hdl.var
+-incdir
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/rtl
+-incdir
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/axi_vc/
+-incdir
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/spi_vc/
+-incdir
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/design_spec/
+-incdir
+../harness/
+-incdir
+../tests
+-errormax
+1
+-define
+TRACER_ENABLE
+-incdir
+/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src

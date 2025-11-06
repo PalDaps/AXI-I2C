@@ -1,0 +1,48 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Oct 24, 2025 at 01:31:33 MSK
+xrun
+	-compile
+	test_files_pkg.sv
+	tests.sv
+	-cdslib /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/tb/sim/cds.lib
+	-hdlvar /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/tb/sim/hdl.var
+	-incdir /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/rtl
+	-incdir /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/axi_vc/
+	-incdir /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/spi_vc/
+	-incdir /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/design_spec/
+	-incdir ../harness/
+	-incdir ../tests
+	-errormax 1
+	-define TRACER_ENABLE
+	-incdir /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src
+file: test_files_pkg.sv
+`ifdef INCA
+          |
+xmvlog: *W,SRCDEPR (/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/ovm_macros.svh,29|10): Indicated Source (INCA) is deprecated. Use (XCELIUM) instead.
+(`include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/ovm_macros.svh line 29, file: test_files_pkg.sv line 9)
+`ifndef INCA
+           |
+xmvlog: *W,SRCDEPR (/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/macros/ovm_phase_defines.svh,23|11): Indicated Source (INCA) is deprecated. Use (XCELIUM) instead.
+(`include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/macros/ovm_phase_defines.svh line 23, `include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/ovm_macros.svh line 43, file: test_files_pkg.sv line 9)
+`ifndef INCA
+           |
+xmvlog: *W,SRCDEPR (/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/macros/ovm_object_defines.svh,1453|11): Indicated Source (INCA) is deprecated. Use (XCELIUM) instead.
+(`include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/macros/ovm_object_defines.svh line 1453, `include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/ovm_macros.svh line 44, file: test_files_pkg.sv line 9)
+`ifndef INCA
+           |
+xmvlog: *W,SRCDEPR (/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/compatibility/urm_message_defines.svh,51|11): Indicated Source (INCA) is deprecated. Use (XCELIUM) instead.
+(`include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/compatibility/urm_message_defines.svh line 51, `include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/ovm_macros.svh line 51, file: test_files_pkg.sv line 9)
+`ifdef INCA
+          |
+xmvlog: *W,SRCDEPR (/home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/cdns_additions/cdns_defines.svh,23|10): Indicated Source (INCA) is deprecated. Use (XCELIUM) instead.
+(`include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/cdns_additions/cdns_defines.svh line 23, `include file: /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/ovm-2.1.2_cdn/src/ovm_macros.svh line 56, file: test_files_pkg.sv line 9)
+	module worklib.harness:sv
+		errors: 0, warnings: 0
+file: tests.sv
+xmvlog: *W,SPDUSD: Include directory /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/rtl given but not used.
+xmvlog: *W,SPDUSD: Include directory /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/axi_vc/ given but not used.
+xmvlog: *W,SPDUSD: Include directory /home/IHP/ihp2/Yanova/IP_CORE_LABS/LAB2/spi_tx_test_env/lib/spi_vc/ given but not used.
+xmvlog: *W,SPDUSD: Include directory ../tests given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 9
+TOOL:	xrun(64)	20.09-s012: Exiting on Oct 24, 2025 at 01:31:34 MSK  (total: 00:00:01)
